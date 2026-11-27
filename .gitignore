@@ -1,0 +1,12 @@
+# Build output
+bin/
+
+# Libraries (download separately, see README)
+lib/*.jar
+
+# Editor settings
+.vscode/
+
+# Large dataset and archives (distributed through GitHub Releases)
+data/Health_and_Personal_Care.jsonl
+*.zip
